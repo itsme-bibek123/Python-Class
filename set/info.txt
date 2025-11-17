@@ -1,0 +1,5 @@
+types of sets 
+
+1. set() -> Mutable
+2. frozenset() ->Immutable
+
